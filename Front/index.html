@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gestão de Movimentações</title>
+        <link rel="stylesheet" href="./styles/style.css">
+    </head>
+    <body>
+        <main>
+            <header>
+                <h1>Gestão de Movimentações</h1>
+                <p>
+                    Registre, atualize e remova movimentações de produtos de forma simples e eficiente.
+                </p>
+            </header>
+            <section>
+                <div>
+                    <span>Dados das Movimentações</span>
+                    <h2>Gerenciar Movimentações</h2>
+                </div>
+                <div class="campos">
+                    <label>
+                        <span>ID:</span>
+                        <input type="text" id="id" placeholder="Digite o ID da movimentação">
+                    </label>
+                    <label>
+                        <span>Produto:</span>
+                        <input type="text" id="produto" placeholder="Digite o nome do produto">
+                    </label>
+                    <label>
+                        <span>Tipo de Movimentação:</span>
+                        <select id="tipo">
+                            <option value="">Selecione o tipo</option>
+                            <option value="E">Entrada</option>
+                            <option value="S">Saída</option>
+                        </select>
+                    </label>
+                    <label>
+                        <span>Quantidade:</span>
+                        <input type="number" id="quantidade" min="1" placeholder="Digite a quantidade">
+                    </label>
+                    <label>
+                        <span>Responsável:</span>
+                        <input type="text" id="responsavel" placeholder="Digite o nome do responsável">
+                    </label>
+                    <div class="botoes">
+                        <button id="btnCadastrar" onclick="cadastrar()">Cadastrar</button>
+                        <button id="btnProcurar" onclick="procurar()">Procurar</button>
+                        <button id="btnAtualizar" onclick="atualizar()">Atualizar</button>
+                        <button id="btnRemover" onclick="remover()">Remover</button>
+                    </div>
+                    <div id="resultado"></div>
+                </div>
+            </section>
+            <section>
+                <div>
+                    <span>Estoque</span>
+                    <h2>Saldo atual por produto</h2>
+                </div>
+                <div id="saldos"></div>
+            </section>
+            <section>
+                <div>
+                    <span>Histórico</span>
+                    <h2>Movimentações Registradas</h2>
+                </div>
+                <div id="movimentacoes"></div>
+            </section>
+        </main>
+        <script src="scripts/index.js"></script>
+    </body>
+</html>
