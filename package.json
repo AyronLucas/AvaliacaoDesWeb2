@@ -1,24 +1,16 @@
 {
-  "name": "nota-de-estudo-ads",
-  "version": "1.0.0",
-  "description": "Minha primeira API",
-  "homepage": "https://github.com/AyronLucas/AvaliacaoDesWeb2#readme",
-  "bugs": {
-    "url": "https://github.com/AyronLucas/AvaliacaoDesWeb2/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/AyronLucas/AvaliacaoDesWeb2.git"
-  },
-  "license": "ISC",
-  "author": "Ayron Lucas",
-  "type": "module",
-  "main": "Back/index.js",
-  "scripts": {
-    "dev": "node Back/index.js"
-  },
-  "dependencies": {
-    "cors": "^2.8.6",
-    "express": "^5.3.0"
-  }
+ "name": "avaliacao-des-web2",
+ "version": "1.0.0",
+ "description": "API de controle de movimentação de estoque",
+ "license": "ISC",
+ "author": "Ayron Lucas",
+ "type": "module",
+ "main": "Back/index.js",
+ "scripts": {
+   "dev": "node --watch Back/index.js"
+ },
+ "dependencies": {
+   "cors": "^2.8.6",
+   "express": "^5.3.0"
+ }
 }
